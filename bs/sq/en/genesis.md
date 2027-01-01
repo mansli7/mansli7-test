@@ -13,7 +13,7 @@ title: Genesis Study Questions
 ---
 
 
-Genesis 1-4
+### Genesis 1–4
 
 ---
 
@@ -37,55 +37,59 @@ Genesis 1-4
 ---
 
 
-9. Genesis 5-8 (questions marked * are optional)
+### Genesis 5–8
+
+Questions marked with an asterisk (*) are optional.
 
 ---
 
 
-10. In the genealogy in chapter 5, who walked faithfully with God and was taken away by Him? Who lived the longest? What did Lamech say when he named Noah?
+1. In the genealogy in chapter 5, who walked faithfully with God and was taken away by Him? Who lived the longest? What did Lamech say when he named Noah?
 
-11. Based on Genesis 4–6, who do you think the sons of God were? Who were the daughters of humans?*
+2. Based on Genesis 4–6, who do you think the sons of God were? Who were the daughters of humans?*
 
-12. What did the LORD see that made Him regret making human beings on the earth? How did He feel in His heart?
+3. What did the LORD see that made Him regret making human beings on the earth? How did He feel in His heart?
 
-13. How would God wipe out the human race He had created, along with the animals, the creatures that move along the ground, and the birds of the sky?
+4. How would God wipe out the human race He had created, along with the animals, the creatures that move along the ground, and the birds of the sky?
 
-14. Why did Noah find favor in the eyes of the LORD? What did God command Noah to make, and what was it for? Did Noah obey God?
+5. Why did Noah find favor in the eyes of the LORD? What did God command Noah to make, and what was it for? Did Noah obey God?
 
-15. How old was Noah when the floodwaters came on the earth? What was wiped out from the earth? Who was left?
+6. How old was Noah when the floodwaters came on the earth? What was wiped out from the earth? Who was left?
 
-16. When was the earth completely dry? What did Noah do after he came out of the ark? When the LORD smelled the pleasing aroma, what did He say in His heart?
+7. When was the earth completely dry? What did Noah do after he came out of the ark? When the LORD smelled the pleasing aroma, what did He say in His heart?
 
-17. Counting from when God created Adam, in what year did Noah enter the ark? In what year did each person from Adam to Lamech in chapter 5 die or was taken away by God? What do you notice?* (Hint: Use the genealogy in chapter 5 to work it out.)
-
----
-
-
-18. Genesis 9-12 (questions marked * are optional)
+8. Counting from when God created Adam, in what year did Noah enter the ark? In what year did each person from Adam to Lamech in chapter 5 die or was taken away by God? What do you notice?* (Hint: Use the genealogy in chapter 5 to work it out.)
 
 ---
 
 
-19. After the flood, what did God allow people to add to their food, and with what restriction? What punishment did God declare for those who shed human blood?
+### Genesis 9–12
 
-20. With whom did God make a covenant? What were its main points and its sign?
-
-21. What happened after Noah became drunk? Whom did he curse to be a slave? Whose God did he call the LORD? How did he bless Shem and Japheth?
-
-22. Who was a mighty warrior on earth? Before whom was he a mighty hunter? Which cities were the first centres of his kingdom, and in what land?
-
-23. How many nations are recorded in Genesis 10?* (Hint: Picture the genealogy as a tree. Shem, Ham, and Japheth are the three main trunks. Count every descendant branch and leaf, but do not count the three main trunks themselves or the Philistines.)
-
-24. What did the people want to build, and for what purpose? Did this go against God's will? Why did they later stop building? What was the city called, and why was it given that name? With whose kingdom is it connected?
-
-25. What did God command Abram to leave, and where was he to go? What promises did God give him? Whom did the blessing and the curse concern? Through whom would all peoples on earth be blessed? How did Abram respond? To whom did he build altars, and on whose name did he call?
-
-26. Why did Abram go down to Egypt? Does the passage say that God told him to do so? What happened to him and his household there? Who rescued them?
+Questions marked with an asterisk (*) are optional.
 
 ---
 
 
-Genesis 13–16
+1. After the flood, what did God allow people to add to their food, and with what restriction? What punishment did God declare for those who shed human blood?
+
+2. With whom did God make a covenant? What were its main points and its sign?
+
+3. What happened after Noah became drunk? Whom did he curse to be a slave? Whose God did he call the LORD? How did he bless Shem and Japheth?
+
+4. Who was a mighty warrior on earth? Before whom was he a mighty hunter? Which cities were the first centres of his kingdom, and in what land?
+
+5. How many nations are recorded in Genesis 10?* (Hint: Picture the genealogy as a tree. Shem, Ham, and Japheth are the three main trunks. Count every descendant branch and leaf, but do not count the three main trunks themselves or the Philistines.)
+
+6. What did the people want to build, and for what purpose? Did this go against God's will? Why did they later stop building? What was the city called, and why was it given that name? With whose kingdom is it connected?
+
+7. What did God command Abram to leave, and where was he to go? What promises did God give him? Whom did the blessing and the curse concern? Through whom would all peoples on earth be blessed? How did Abram respond? To whom did he build altars, and on whose name did he call?
+
+8. Why did Abram go down to Egypt? Does the passage say that God told him to do so? What happened to him and his household there? Who rescued them?
+
+---
+
+
+### Genesis 13–16
 
 ---
 
@@ -109,7 +113,7 @@ Genesis 13–16
 ---
 
 
-Genesis 17–20
+### Genesis 17–20
 
 ---
 
@@ -121,7 +125,7 @@ Genesis 17–20
 ---
 
 
-Genesis 21–24
+### Genesis 21–24
 
 ---
 
@@ -137,7 +141,7 @@ Genesis 21–24
 ---
 
 
-Genesis 25–28
+### Genesis 25–28
 
 ---
 
@@ -153,7 +157,7 @@ Genesis 25–28
 ---
 
 
-Genesis 29–32
+### Genesis 29–32
 
 ---
 
@@ -167,7 +171,7 @@ Genesis 29–32
 ---
 
 
-Genesis 33–36
+### Genesis 33–36
 
 ---
 
@@ -185,7 +189,7 @@ Genesis 33–36
 ---
 
 
-Genesis 37–40
+### Genesis 37–40
 
 ---
 
@@ -203,7 +207,7 @@ Genesis 37–40
 ---
 
 
-Genesis 41–44
+### Genesis 41–44
 
 ---
 
@@ -221,7 +225,7 @@ Genesis 41–44
 ---
 
 
-Genesis 45–48
+### Genesis 45–48
 
 ---
 
@@ -241,7 +245,7 @@ Genesis 45–48
 ---
 
 
-Genesis 49–50
+### Genesis 49–50
 
 ---
 
